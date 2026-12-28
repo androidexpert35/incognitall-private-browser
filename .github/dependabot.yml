@@ -1,0 +1,28 @@
+version: 2
+
+updates:
+  - package-ecosystem: gradle
+    directory: /
+    target-branch: develop
+    schedule:
+      interval: weekly
+      day: monday
+      time: "06:00"
+      timezone: Europe/Rome
+    open-pull-requests-limit: 10
+    ignore:
+      # GitHub Packages asks for credentials that Dependabot does not have.
+      - dependency-name: "com.tony.coreui:coreui"
+    labels:
+      - dependencies
+
+  - package-ecosystem: github-actions
+    directory: /
+    target-branch: develop
+    schedule:
+      interval: weekly
+      day: monday
+      time: "06:30"
+      timezone: Europe/Rome
+    labels:
+      - dependencies

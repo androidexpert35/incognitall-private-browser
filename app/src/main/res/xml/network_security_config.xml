@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Enforce HTTPS-only traffic app-wide.
+    - cleartextTrafficPermitted="false" blocks all plain HTTP connections.
+    - Only the system trust store is used; no custom or user-added CAs are trusted.
+    This applies to all network calls: GeckoView, OkHttp, and any system API.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

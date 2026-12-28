@@ -1,0 +1,362 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name" translatable="false">IncognitAll</string>
+    <string name="browser_error_empty_navigation_input">Enter a web address or search term.</string>
+    <string name="browser_error_session_start">Unable to start a private browsing session.</string>
+    <string name="browser_error_panic_close">Unable to complete panic close.</string>
+    <string name="browser_error_tab_limit">You have reached the maximum number of tabs. Close one to open another.</string>
+    <string name="browser_error_link_not_supported">This link can’t be opened here.</string>
+    <string name="browser_logo_content_description">IncognitAll logo</string>
+    <string name="browser_address_bar_secure_content_description">Secure connection</string>
+    <string name="browser_address_bar_insecure_content_description">Connection is not secure</string>
+    <string name="browser_address_bar_clear_content_description">Clear address bar</string>
+    <string name="browser_address_bar_placeholder">Search or enter URL</string>
+    <string name="browser_home_content_description">Home</string>
+    <string name="favourites_title">Favourites</string>
+    <string name="favourites_page_saved_content_description">Favourites. This page is saved</string>
+    <string name="favourites_add_page">Add this page</string>
+    <string name="favourites_remove_page">Saved. Tap to remove</string>
+    <string name="favourites_remove_content_description">Remove %1$s from favourites</string>
+    <string name="favourites_empty">Pages you save appear here and on the New tab screen.</string>
+    <string name="favourites_note">Encrypted on this phone. Wipe keeps your favourites.</string>
+    <string name="favourites_error_read">Your favourites could not be read.</string>
+    <string name="favourites_error_save">Your favourites could not be changed.</string>
+    <string name="favourites_error_full">No more favourites can be saved. Remove one first.</string>
+    <string name="browser_reload_content_description">Reload page</string>
+    <string name="browser_stop_content_description">Stop loading</string>
+    <string name="browser_wipe_label">Wipe</string>
+    <string name="browser_wipe_now_label">Wipe without asking</string>
+    <string name="browser_panic_close_dialog_title">Wipe this session?</string>
+    <string name="browser_panic_close_dialog_message">This closes the browser, clears the current private session and removes it from recent apps.</string>
+    <string name="browser_panic_close_dialog_confirm">Wipe</string>
+    <string name="browser_panic_close_dialog_cancel">Cancel</string>
+    <plurals name="browser_tabs_open">
+        <item quantity="one">%1$d tab open</item>
+        <item quantity="other">%1$d tabs open</item>
+    </plurals>
+    <string name="browser_more_options_content_description">More options</string>
+    <string name="browser_menu_back">Back</string>
+    <string name="browser_menu_forward">Forward</string>
+    <string name="browser_menu_reload">Reload</string>
+    <string name="browser_menu_find_in_page">Find in page</string>
+    <string name="browser_menu_desktop_site">Desktop site</string>
+    <string name="browser_menu_text_size">Text size</string>
+    <string name="browser_menu_text_smaller">Smaller text</string>
+    <string name="browser_menu_text_larger">Larger text</string>
+    <string name="browser_menu_text_smaller_symbol" translatable="false">A\u2212</string>
+    <string name="browser_menu_text_larger_symbol" translatable="false">A+</string>
+    <string name="browser_menu_text_percent" translatable="false">%1$d%%</string>
+    <string name="browser_error_text_size">The text size could not be saved.</string>
+    <string name="browser_menu_reopen_closed_tab">Reopen closed tab</string>
+    <string name="find_in_page_label">Find in page</string>
+    <string name="find_in_page_previous">Previous match</string>
+    <string name="find_in_page_next">Next match</string>
+    <string name="find_in_page_close">Close find in page</string>
+    <string name="find_in_page_no_matches">No matches</string>
+    <string name="find_in_page_match">Match %1$d of %2$d</string>
+    <string name="find_in_page_match_uncounted">Match %1$d</string>
+
+    <string name="tab_switcher_title">Tabs</string>
+    <string name="tab_switcher_back_content_description">Close tab switcher</string>
+    <string name="tab_switcher_new_tab_content_description">New tab</string>
+    <string name="tab_switcher_close_tab_content_description">Close %1$s</string>
+    <string name="tab_switcher_close_all">Close all</string>
+    <plurals name="tab_switcher_tab_count">
+        <item quantity="one">%1$d tab open</item>
+        <item quantity="other">%1$d tabs open</item>
+    </plurals>
+    <string name="tab_switcher_new_tab_label">New tab</string>
+    <string name="tab_switcher_search_placeholder">Search tabs</string>
+    <string name="tab_switcher_empty_search">No tabs match your search.</string>
+    <string name="tab_switcher_empty">Open a new tab to get started.</string>
+    <string name="tab_switcher_new_tab_locked_content_description">New tab, not available in %1$s</string>
+    <string name="tab_switcher_single_tab">%1$s uses one tab at a time.</string>
+
+    <string name="browser_context_menu_open_in_new_tab">Open in new tab</string>
+    <string name="browser_context_menu_open_here">Open in this tab</string>
+    <string name="browser_context_menu_open_here_detail">Replaces the current page</string>
+    <string name="browser_context_menu_not_available">Not available in %1$s</string>
+    <string name="browser_context_menu_copy_link">Copy link address</string>
+    <string name="browser_context_menu_copy_image_address">Copy image address</string>
+    <string name="single_tab_notice_title">%1$s uses a single tab</string>
+    <string name="single_tab_notice_new_tab_text">For your security, you can’t open a second tab. You can start again from a blank page: the current one will close.</string>
+    <string name="single_tab_notice_link_text">For your security, you can’t open a second tab. You can open the link here, in place of the current page.</string>
+    <string name="single_tab_notice_restart">Close and start again</string>
+    <string name="single_tab_notice_change_level">Change protection level</string>
+    <string name="single_tab_notice_stay">Stay here</string>
+
+    <string name="settings_protection_level_private_card">Everyday browsing. All websites work.</string>
+    <string name="settings_protection_level_hardened_card">Stricter privacy. Some sites break.</string>
+    <string name="settings_protection_level_maximum_card">One tab, strictest limits. Many sites break.</string>
+    <string name="settings_section_browsing">Browsing</string>
+    <string name="settings_locked_home">Cookies and ad blocking are controlled by the %1$s protection level.</string>
+    <string name="settings_locked_state">Locked by the protection level</string>
+    <string name="settings_value_on">On</string>
+    <string name="settings_value_off">Off</string>
+    <string name="settings_percent" translatable="false">%1$d%%</string>
+    <string name="settings_text_title">Text size</string>
+    <string name="settings_about_title">About and privacy</string>
+    <string name="settings_javascript_change_failed">JavaScript could not be changed. The previous setting is still active.</string>
+    <string name="settings_change_level">Change protection level</string>
+    <string name="settings_cookie_intro">Cookies set by sites other than the one you are visiting. They are often used to follow you around the web.</string>
+    <string name="settings_cookie_strict_detail">Blocks every third-party cookie. Some sign-ins and embedded content may fail.</string>
+    <string name="settings_cookie_standard_detail">Blocks third-party cookies from known trackers and allows the rest.</string>
+    <string name="settings_cookie_allow_detail">Blocks nothing. Use it only if a site needs it.</string>
+    <string name="settings_level_javascript" translatable="false">JavaScript</string>
+    <string name="settings_level_webgl" translatable="false">WebGL</string>
+    <string name="settings_level_webrtc" translatable="false">WebRTC</string>
+    <string name="settings_level_fingerprint">Fingerprint protection</string>
+    <string name="settings_level_tabs">Tabs</string>
+    <string name="settings_level_wipe">Wipe after you leave</string>
+    <string name="settings_level_baseline">Baseline</string>
+    <string name="settings_level_full">Full</string>
+    <string name="settings_level_your_choice">Your choice</string>
+    <string name="settings_level_many">Many</string>
+    <string name="settings_level_one">One</string>
+    <string name="settings_level_at_once">At once</string>
+    <string name="settings_level_in_use">This level is in use.</string>
+    <plurals name="settings_level_change_closes_tabs">
+        <item quantity="one">Session data will be cleared, the current page will reload and the other tab will close.</item>
+        <item quantity="other">Session data will be cleared, the current page will reload and the other %1$d tabs will close.</item>
+    </plurals>
+    <string name="settings_level_single_tab_title">One tab at a time</string>
+    <string name="settings_level_single_tab_text">For maximum protection, you can’t open a second one. Links open in place of the page you are reading.</string>
+    <string name="settings_level_switch_to">Switch to %1$s</string>
+    <string name="settings_level_applying">Applying the protection level</string>
+    <string name="settings_javascript_toggle">Allow JavaScript in Ultra</string>
+    <string name="settings_javascript_dialog_title">Change JavaScript in Ultra?</string>
+    <string name="settings_javascript_dialog_confirm">Change</string>
+    <string name="settings_search_engine_intro">Used when you type words instead of an address.</string>
+    <string name="settings_adblock_switch">Block ads and trackers</string>
+    <string name="settings_adblock_on_detail">On for every site</string>
+    <string name="settings_adblock_off_detail">Off. Your session is less protected.</string>
+    <string name="settings_list_updated_on">updated %1$s</string>
+    <string name="settings_list_never_updated">never updated</string>
+    <string name="settings_list_loaded">%1$s rules, %2$s</string>
+    <string name="settings_list_not_loaded">Not loaded, %1$s</string>
+    <string name="settings_text_smaller_symbol" translatable="false">A−</string>
+    <string name="settings_text_larger_symbol" translatable="false">A+</string>
+    <string name="settings_text_smaller">Smaller text</string>
+    <string name="settings_text_larger">Larger text</string>
+    <string name="settings_text_explanation">Applies to web pages on every site. The app\’s own text follows your phone\’s font size.</string>
+    <string name="settings_text_reset">Reset to %1$d%%</string>
+    <string name="settings_text_sample_title">The safelight</string>
+    <string name="settings_text_sample_body">Photographic paper cannot see red. That is why you can work without spoiling it.</string>
+    <string name="settings_about_does">What it does</string>
+    <string name="settings_about_does_private">Every session is private. There is no normal mode.</string>
+    <string name="settings_about_does_no_clear_text">Browsing data is never stored in clear text on this phone.</string>
+    <string name="settings_about_does_no_analytics">No analytics and no account.</string>
+    <string name="settings_about_cannot">What it cannot do</string>
+    <string name="settings_about_cannot_network">Hide your activity from your internet provider or from the sites you visit.</string>
+    <string name="settings_about_cannot_usage">Remove Android\’s own record that you used the app.</string>
+    <string name="settings_about_cannot_memory">Protect an open app from someone analysing the phone\’s memory.</string>
+    <string name="settings_about_details">Details</string>
+    <string name="settings_about_version">Version</string>
+    <string name="settings_about_privacy_policy">Privacy policy</string>
+    <string name="settings_about_licenses">Open source licenses</string>
+    <string name="settings_license_font" translatable="false">Schibsted Grotesk (SIL Open Font License)</string>
+    <string name="settings_license_close">Close</string>
+    <string name="settings_save_failed">The setting could not be saved.</string>
+    <string name="settings_title">Settings</string>
+    <string name="settings_back_content_description">Back</string>
+    <string name="settings_section_privacy">Privacy</string>
+
+    <!-- Protection levels (Phase 3) -->
+    <string name="settings_section_protection_level">Protection level</string>
+    <string name="settings_protection_level_private">Daily</string>
+    <string name="settings_protection_level_private_summary">Everyday browsing. All websites work normally.</string>
+    <string name="settings_protection_level_hardened">Hardened</string>
+    <string name="settings_protection_level_hardened_summary">Stricter privacy for sensitive browsing. Some sites break.</string>
+    <string name="settings_protection_level_maximum">Ultra</string>
+    <string name="settings_protection_level_maximum_summary">Unless you change it, browsing data is wiped the moment you leave the app. Many sites break.</string>
+    <string name="settings_protection_level_maximum_disclaimer">Ultra reduces the data left on this device. It does not protect against analysis of device memory while the app is running.</string>
+    <string name="settings_protection_level_locked_caption">Controlled by the %1$s protection level.</string>
+    <string name="settings_protection_level_change_body">Browsing data for this session will be cleared and every open page will reload.</string>
+    <string name="settings_protection_level_change_cancel">Cancel</string>
+    <string name="settings_protection_level_change_failed">The protection level could not be applied. The previous level is still active.</string>
+    <string name="browser_protection_panel_level">Protection level: %1$s</string>
+    <string name="settings_search_engine_headline">Search engine</string>
+    <string name="settings_search_engine_recommended">Recommended</string>
+    <string name="settings_search_engine_duckduckgo" translatable="false">DuckDuckGo</string>
+    <string name="settings_search_engine_brave" translatable="false">Brave Search</string>
+    <string name="settings_search_engine_startpage" translatable="false">Startpage</string>
+    <string name="settings_search_engine_google" translatable="false">Google</string>
+    <string name="settings_search_engine_yahoo" translatable="false">Yahoo</string>
+    <string name="settings_search_engine_bing" translatable="false">Bing</string>
+    <string name="settings_safe_browsing_headline">Safe Browsing protection</string>
+    <string name="settings_safe_browsing_enabled">Blocks malicious and phishing sites</string>
+    <string name="settings_safe_browsing_disabled">Off. Dangerous sites are not blocked</string>
+
+    <string name="settings_adblock_toggle_headline">Ad blocking</string>
+
+    <string name="settings_section_cookie_blocking">Third-party cookies</string>
+    <string name="settings_cookie_mode_strict">Strict</string>
+    <string name="settings_cookie_mode_standard">Standard</string>
+    <string name="settings_cookie_mode_disabled">Allow all</string>
+    <string name="settings_cookie_warning_disabled">All third-party cookies are allowed. Your privacy may be reduced.</string>
+
+    <string name="settings_section_filter_lists">Filter lists</string>
+    <string name="settings_blocklist_update_button">Update lists</string>
+    <string name="settings_blocklist_updated">Filter lists updated successfully.</string>
+    <string name="settings_blocklist_already_up_to_date">Filter lists are already up to date.</string>
+    <string name="settings_blocklist_update_failed">Failed to update filter lists: %1$s</string>
+
+    <string name="blocklist_name_easylist" translatable="false">EasyList</string>
+    <string name="blocklist_name_easyprivacy" translatable="false">EasyPrivacy</string>
+    <string name="blocklist_name_istilldontcare" translatable="false">I still don’t care about cookies</string>
+    <string name="blocklist_name_easylist_cookie" translatable="false">EasyList Cookie</string>
+    <string name="blocklist_name_unknown">Unknown list</string>
+    <string name="blocklist_failure_download_failed">One or more lists could not be downloaded.</string>
+    <string name="blocklist_failure_update_check_failed">Unable to check for filter list updates.</string>
+
+    <string name="browser_initializing_protection">Setting up protection...</string>
+    <string name="browser_initializing_protection_refreshing">Refreshing protection lists...</string>
+    <string name="browser_initializing_protection_applying">Applying updated rules...</string>
+    <string name="browser_initializing_protection_skip">Skip</string>
+    <string name="browser_initializing_protection_failed">The protection lists could not be downloaded, and browsing needs them. Check your connection. IncognitAll also tries again on its own.</string>
+    <string name="browser_initializing_protection_retry">Try again</string>
+
+    <string name="browser_shield_content_description">Open protection details</string>
+    <string name="browser_shield_state_description">%1$s. Protection level: %2$s</string>
+
+    <string name="browser_protection_title_active">Shields active</string>
+    <string name="browser_protection_title_warning">Reduced protection</string>
+    <string name="browser_protection_title_off">Checking protection</string>
+    <string name="browser_prompt_default_title">Message from this page</string>
+    <string name="browser_prompt_ok" translatable="false">OK</string>
+    <string name="browser_prompt_cancel">Cancel</string>
+    <string name="browser_prompt_clear">Clear</string>
+    <string name="browser_prompt_choice_title">Choose an option</string>
+    <string name="browser_prompt_time_title">Choose a time</string>
+    <string name="browser_prompt_auth_title">Sign in</string>
+    <string name="browser_prompt_auth_host">%1$s asks for a username and password.</string>
+    <string name="browser_prompt_auth_unknown_host">This site asks for a username and password.</string>
+    <string name="browser_prompt_auth_retry">The previous username or password was not accepted.</string>
+    <string name="browser_prompt_auth_username">Username</string>
+    <string name="browser_prompt_auth_password">Password</string>
+    <string name="browser_prompt_auth_sign_in">Sign in</string>
+    <string name="browser_prompt_leave_title">Leave this page?</string>
+    <string name="browser_prompt_leave_message">Changes you made on this page may be lost.</string>
+    <string name="browser_prompt_leave_confirm">Leave</string>
+    <string name="browser_prompt_leave_stay">Stay</string>
+    <!-- Protection summary -->
+    <string name="protection_summary_daily">Everything is on. Hardened adds stronger fingerprint protection.</string>
+    <string name="protection_summary_full">All six protections are at full strength.</string>
+    <string name="protection_summary_off_one">%1$s is off. Tap it to turn it back on.</string>
+    <string name="protection_summary_off_two">%1$s and %2$s are off. Tap a tile to turn them back on.</string>
+    <string name="protection_summary_off_three">%1$s, %2$s and %3$s are off. Tap a tile to turn them back on.</string>
+    <string name="protection_name_adblock">Ad blocking</string>
+    <string name="protection_name_cookies">Cookie blocking</string>
+    <string name="protection_name_safe_browsing">Safe Browsing</string>
+    <string name="protection_tile_cookies">Third-party cookies</string>
+    <string name="protection_tile_ads">Ads and trackers</string>
+    <string name="protection_tile_sites">Dangerous sites</string>
+    <string name="protection_tile_connections">Connections</string>
+    <string name="protection_tile_fingerprinting">Fingerprinting</string>
+    <string name="protection_tile_wipe">Wipe after you leave</string>
+    <string name="protection_value_cookies_trackers">Trackers blocked</string>
+    <string name="protection_value_cookies_all">All blocked</string>
+    <string name="protection_value_allowed">Allow all</string>
+    <string name="protection_value_blocked">Blocked</string>
+    <string name="protection_value_not_blocked">Not blocked</string>
+    <string name="protection_value_https_only">HTTPS only</string>
+    <string name="protection_value_fingerprinting_basic">Basic protection</string>
+    <string name="protection_value_fingerprinting_full">Full protection</string>
+    <string name="protection_value_wipe_immediately">Immediately</string>
+    <string name="protection_value_wipe_never">Never</string>
+    <plurals name="protection_value_wipe_minutes">
+        <item quantity="one">%1$d minute</item>
+        <item quantity="other">%1$d minutes</item>
+    </plurals>
+    <string name="protection_ring_description">Six protections: %1$s</string>
+    <plurals name="protection_ring_full">
+        <item quantity="one">%1$d full</item>
+        <item quantity="other">%1$d full</item>
+    </plurals>
+    <plurals name="protection_ring_basic">
+        <item quantity="one">%1$d basic</item>
+        <item quantity="other">%1$d basic</item>
+    </plurals>
+    <plurals name="protection_ring_off">
+        <item quantity="one">%1$d off</item>
+        <item quantity="other">%1$d off</item>
+    </plurals>
+    <string name="protection_change">Change</string>
+    <!-- New tab -->
+    <string name="new_tab_title">Private session, every time.</string>
+    <plurals name="new_tab_wipe_after_minutes">
+        <item quantity="one">Browsing data is wiped when you close it, or %1$d minute after you leave the app.</item>
+        <item quantity="other">Browsing data is wiped when you close it, or %1$d minutes after you leave the app.</item>
+    </plurals>
+    <string name="new_tab_wipe_immediately">Browsing data is wiped when you close it, or as soon as you leave the app.</string>
+    <string name="new_tab_wipe_on_close">Browsing data is wiped when you close it.</string>
+    <string name="new_tab_level_trackers_blocked">Trackers blocked, HTTPS-only</string>
+    <string name="new_tab_level_cookies_blocked">Third-party cookies blocked, HTTPS-only</string>
+    <string name="new_tab_level_reduced">Reduced protection, HTTPS-only</string>
+    <string name="new_tab_details">Details</string>
+    <string name="tab_switcher_clear_search">Clear search</string>
+
+    <!-- Introductory guide -->
+    <string name="guide_welcome_title">Welcome to IncognitAll</string>
+    <string name="guide_welcome_text">Every session here is private. You decide how much to protect it.</string>
+    <string name="guide_welcome_account_title">No account, no analytics</string>
+    <string name="guide_welcome_account_text">Browsing data is never stored unencrypted on the phone.</string>
+    <string name="guide_welcome_vpn_title">Pair it with a VPN</string>
+    <string name="guide_welcome_vpn_text">The app protects the data on your phone. A VPN hides sites from your provider and your IP address from sites. If you sign in, a site still knows who you are.</string>
+    <string name="guide_choose">Choose your protection</string>
+    <string name="guide_recommended_settings">Use recommended settings</string>
+    <string name="guide_step">Step %1$d of %2$d</string>
+    <string name="guide_level_title">How much protection?</string>
+    <string name="guide_level_text">More protection means more sites that don’t work. You can change your mind in Settings.</string>
+    <string name="guide_recommended">Recommended</string>
+    <string name="guide_row_sites">Websites</string>
+    <string name="guide_row_location">Location</string>
+    <string name="guide_row_recognition">Tracking defences</string>
+    <string name="guide_sites_all">All work</string>
+    <string name="guide_sites_some">Some logins fail</string>
+    <string name="guide_sites_many">Many fail</string>
+    <string name="guide_tabs_many">More than one</string>
+    <string name="guide_tabs_one">Just one</string>
+    <string name="guide_location_ask">Sites may ask for it</string>
+    <string name="guide_location_denied">Always denied</string>
+    <string name="guide_defense_baseline">Basic</string>
+    <string name="guide_defense_full">Full</string>
+    <string name="guide_continue">Continue</string>
+    <string name="guide_exit_title">What about when you leave?</string>
+    <string name="wipe_choice_text">Choose how soon IncognitAll closes your tabs and wipes the data if you switch apps or lock your phone.</string>
+    <string name="settings_wipe_never_warning">Tabs stay open until you tap Wipe or the app closes. Anyone with your phone can see them.</string>
+    <string name="settings_wipe_level_note">If you change the protection level, its recommended time comes back.</string>
+    <string name="guide_node_leave">You leave</string>
+    <string name="guide_node_wiped">Session wiped</string>
+    <string name="guide_note_return">If you come back sooner, your tabs are as you left them.</string>
+    <string name="guide_note_at_once">This also applies if you leave briefly to copy a code: the page is gone when you return. If that is too much, pick a longer time.</string>
+    <string name="guide_off_visible_title">Anyone with your phone can see them</string>
+    <string name="guide_off_visible_text">Tabs stay open until you tap Wipe.</string>
+    <string name="guide_off_save_title">Tabs are not saved</string>
+    <string name="guide_off_save_text">If you close the app, or Android closes it, the session is lost anyway.</string>
+    <string name="guide_ready_title">All set</string>
+    <string name="guide_edit">Edit</string>
+    <string name="guide_wipe_button_text">This button is always in the bottom bar. It clears the session and closes the app. Favourites stay.</string>
+    <string name="guide_start">Start browsing</string>
+    <string name="guide_save">Save</string>
+    <string name="guide_apply_failed">Your choices could not be applied. Try again.</string>
+    <string name="guide_review">Review the intro guide</string>
+    <plurals name="guide_wait">
+        <item quantity="one">%1$d-minute wait</item>
+        <item quantity="other">%1$d-minute wait</item>
+    </plurals>
+    <!-- Notification of the active session -->
+    <string name="session_notification_channel">Active session</string>
+    <string name="session_notification_channel_description">Reminds you that a private session is open. Tapping it wipes the session.</string>
+    <string name="session_notification_active_title">Private session active</string>
+    <string name="session_notification_left_title">Session still active</string>
+    <string name="session_notification_wiping_title">Wiping the session…</string>
+    <string name="session_notification_active_tap">Tap here to wipe it and close the app.</string>
+    <string name="session_notification_left_tap">Tap here to wipe it now.</string>
+    <plurals name="session_notification_wipe_after_minutes">
+        <item quantity="one">You set the automatic wipe to %1$d\u00A0minute after you leave.</item>
+        <item quantity="other">You set the automatic wipe to %1$d\u00A0minutes after you leave.</item>
+    </plurals>
+    <string name="session_notification_wipe_never">You turned off the automatic wipe: it stays open until you wipe it.</string>
+    <string name="session_notification_wipe_immediately">With Ultra it is wiped as soon as you leave.</string>
+    <string name="session_notification_return">Back to the session</string>
+</resources>

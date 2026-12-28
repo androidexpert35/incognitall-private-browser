@@ -1,0 +1,42 @@
+name: Android CI
+
+on:
+  push:
+    branches: [develop]
+  pull_request:
+    branches: [develop, master]
+  workflow_call:
+
+permissions:
+  contents: read
+  packages: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: gradle
+      - name: Validate the Gradle wrapper
+        uses: gradle/actions/wrapper-validation@v6
+      - name: Test the content blocking extension
+        run: node --test tools/extension-tests/*.test.js
+      - name: Run unit tests, security guard and release lint
+        env:
+          # CoreUI is a public package, but GitHub Packages always asks for a token.
+          GITHUB_TOKEN: ${{ github.token }}
+        run: ./gradlew :app:testDebugUnitTest :app:verifyNativeGeckoIdentity :app:lintRelease --no-daemon
+      - name: Save reports
+        if: failure()
+        uses: actions/upload-artifact@v7
+        with:
+          name: reports
+          path: app/build/reports/
+          retention-days: 7

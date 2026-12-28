@@ -1,0 +1,61 @@
+{
+  "manifest_version": 2,
+  "name": "IncognitAll Privacy",
+  "version": "1.4",
+  "description": "Network, cosmetic, cookie-consent, popup, redirect, and viewport protections.",
+  "background": {
+    "scripts": [
+      "network-filter.js",
+      "cosmetic-filter.js",
+      "content-blocker.js",
+      "background.js",
+      "redirect-chain-tracker.js"
+    ]
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["tcf-stub.js"],
+      "run_at": "document_start",
+      "all_frames": true
+    },
+    {
+      "matches": ["<all_urls>"],
+      "js": ["gesture-tracker.js"],
+      "run_at": "document_start",
+      "all_frames": false
+    },
+    {
+      "matches": ["<all_urls>"],
+      "js": ["viewport-inset.js"],
+      "run_at": "document_start",
+      "all_frames": false
+    },
+    {
+      "matches": ["<all_urls>"],
+      "js": ["cosmetic.js"],
+      "run_at": "document_start",
+      "all_frames": true
+    },
+    {
+      "matches": ["<all_urls>"],
+      "js": ["cookie-heuristic.js"],
+      "run_at": "document_end",
+      "all_frames": true
+    }
+  ],
+  "permissions": [
+    "storage",
+    "nativeMessaging",
+    "geckoViewAddons",
+    "webNavigation",
+    "webRequest",
+    "webRequestBlocking",
+    "<all_urls>"
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "farbling@incognitall"
+    }
+  }
+}

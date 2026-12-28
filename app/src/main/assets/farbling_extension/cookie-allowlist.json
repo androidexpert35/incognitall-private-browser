@@ -1,0 +1,26 @@
+{
+  "exactRegistrableDomains": [
+    "americanexpress.com",
+    "bankofamerica.com",
+    "barclays.co.uk",
+    "capitalone.com",
+    "chase.com",
+    "citibank.com",
+    "discover.com",
+    "hsbc.com",
+    "mastercard.com",
+    "pornhub.com",
+    "redtube.com",
+    "visa.com",
+    "wellsfargo.com",
+    "xhamster.com",
+    "xvideos.com",
+    "youjizz.com"
+  ],
+  "prefixPatterns": [
+    "gov."
+  ],
+  "suffixPatterns": [
+    ".gov"
+  ]
+}

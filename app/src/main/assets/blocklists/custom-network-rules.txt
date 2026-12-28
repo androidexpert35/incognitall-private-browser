@@ -1,0 +1,31 @@
+! Local high-priority overrides for video prerolls and aggressive adult-site ad networks.
+! These rules are shipped with the app so they still apply even when upstream lists miss.
+
+||trafficjunky.net^
+||ads.trafficjunky.net^
+||juicyads.com^
+||juicycdn.com^
+||exoclick.com^
+||ads.exoclick.com^
+||plugrush.com^
+||trafficfactory.biz^
+||trafficstars.com^
+||ero-advertising.com^
+||adxpansion.com^
+||realsrv.com^
+||popads.net^
+||hilltopads.net^
+||adtng.com^
+||awejmp.com^
+||rtmark.net^
+||xapads.com^
+||adsco.re^
+||bebi.com^
+||magsrv.com^
+||tsyndicate.com^
+||creativecdn.com^
+||gofkpartner.com^
+||tubecorporate.com/ads
+||pornhub.com^$popup
+||phncdn.com/www-static/js/ads
+||phncdn.com/ads

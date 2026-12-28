@@ -1,0 +1,28 @@
+{
+  "oauthDomains": [
+    "accounts.google.com",
+    "appleid.apple.com",
+    "facebook.com",
+    "login.microsoftonline.com",
+    "live.com"
+  ],
+  "paymentDomains": [
+    "paypal.com",
+    "stripe.com",
+    "adyen.com",
+    "checkoutshopper-live.adyen.com",
+    "secure.payu.com",
+    "3dsecure.io"
+  ],
+  "alwaysAllowRegistrableDomains": [
+    "google.com",
+    "microsoft.com",
+    "paypal.com",
+    "stripe.com",
+    "adyen.com",
+    "facebook.com",
+    "apple.com",
+    "wise.com",
+    "klarna.com"
+  ]
+}

@@ -1,0 +1,76 @@
+# Android Studio and local IDE state
+*.iml
+/.idea/
+/.claude/
+/CLAUDE.local.md
+/.mcp.json
+/.serena/
+/.vscode/
+/.agents/
+/.codex/
+
+# Gradle, Kotlin and generated build output
+/.gradle/
+/.kotlin/
+**/build/
+/captures/
+/.externalNativeBuild/
+/.cxx/
+*.apk
+*.aab
+*.apks
+*.ap_
+*.dex
+*.class
+*.hprof
+*.log
+
+# Signed-artifact output written by Android Studio outside the build directory
+/app/release/
+/app/debug/
+/release/
+output-metadata.json
+
+# Baseline profile and benchmark output
+/app/src/*/generated/
+
+# Machine-local Android configuration
+local.properties
+
+# Signing secrets and credentials
+*.jks
+*.keystore
+*.p12
+*.pepk
+*.pfx
+*.pem
+*.key
+*.b64
+*.base64
+*base64*.txt
+*.p8
+*.der
+*.bks
+*.jceks
+incogniKey*
+/setup-env-release.*
+.env
+.env.*
+service-account*.json
+keystore.properties
+signing.properties
+secrets.properties
+google-services.json
+
+# Test and tooling artefacts produced on a developer machine
+/tools/security/*.out
+*.orig
+*.rej
+
+# Operating-system metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local Play Store artwork and publishing material
+/docs/play-store/

@@ -1,0 +1,19 @@
+name: GeckoView version
+
+on:
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+      - name: Compare the pinned GeckoView with Mozilla's stable release
+        shell: pwsh
+        run: ./tools/security/verify-geckoview-version.ps1

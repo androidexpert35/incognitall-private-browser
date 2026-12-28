@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ghost of ic_launcher_monochrome cropped for the status bar; the system tints it. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="54"
+    android:viewportHeight="54">
+    <group
+        android:translateX="-27"
+        android:translateY="-26.6">
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:fillType="evenOdd"
+            android:pathData="M33,51A21,21 0,0 1,75 51V73A4.2,4.2 0,0 1,66.6 73A4.2,4.2 0,0 0,58.2 73A4.2,4.2 0,0 1,49.8 73A4.2,4.2 0,0 0,41.4 73A4.2,4.2 0,0 1,33 73ZM39.9,48.8a3.1,3.1 0,0 1,6.2 0v3.4a3.1,3.1 0,0 1,-6.2 0ZM53.9,48.8a3.1,3.1 0,0 1,6.2 0v3.4a3.1,3.1 0,0 1,-6.2 0Z" />
+    </group>
+</vector>
