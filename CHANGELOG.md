@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0] - 2026-12-29
+
 ### Added
 - The privacy policy, in the settings under About and privacy.
 - Home button, which shows the New tab screen in the same tab. Back returns to the page.
